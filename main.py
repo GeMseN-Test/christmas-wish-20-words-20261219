@@ -2,8 +2,8 @@ import os
 import re
 
 WISH = (
-    "May this Christmas, your estranged daughter call before dessert, "
-    "laughing, asking whether Grandma still saves her chair beside the window."
+    "May your husband ask you to dance this Christmas and leave his cane "
+    "against the piano for a second song."
 )
 
 
